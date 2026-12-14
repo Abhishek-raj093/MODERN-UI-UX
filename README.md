@@ -20,7 +20,17 @@
 
 ## 🌟 Overview
 
-CodeFlow AI is a responsive AI development assistant landing page built with React and Vite. It introduces intelligent code completion, automated testing, and smart debugging in a polished single-page experience.
+CodeFlow AI is a responsive, modern landing page for an AI-powered development platform. Built with React and Vite, it presents a polished product experience that highlights how developers can accelerate their entire workflow with intelligent assistance.
+
+The interface combines a strong conversion-focused hero section, an interactive code editor showcase, feature demonstrations, pricing information, testimonials, and clear call-to-action areas. It is designed to look sharp across desktop, tablet, and mobile devices while maintaining fast load times and accessible navigation.
+
+The primary experience showcases:
+
+- 🤖 AI-powered code completion and context-aware suggestions
+- 🧪 Automated testing and smart debugging workflows
+- 💻 An interactive, tabbed code editor interface
+- 📱 Responsive navigation and layouts for every screen size
+- ⚡ Fast development and production builds powered by Vite
 
 ---
 
