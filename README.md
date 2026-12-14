@@ -1,4 +1,4 @@
-# CodeFlow AI
+# 🚀 CodeFlow AI
 
 <p align="center">
   <img src="src/assets/Hero.png" alt="CodeFlow AI landing page" />
@@ -18,13 +18,13 @@
 
 ---
 
-## Overview
+## 🌟 Overview
 
 CodeFlow AI is a responsive AI development assistant landing page built with React and Vite. It introduces intelligent code completion, automated testing, and smart debugging in a polished single-page experience.
 
 ---
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [Features](#features)
 - [Tech Stack](#tech-stack)
@@ -35,7 +35,7 @@ CodeFlow AI is a responsive AI development assistant landing page built with Rea
 
 ---
 
-## Features
+## ✨ Features
 
 - Responsive navigation with a mobile menu
 - AI development workflow hero section
@@ -47,7 +47,7 @@ CodeFlow AI is a responsive AI development assistant landing page built with Rea
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 - **React** - Component-based UI development
 - **Vite** - Fast development server and production bundler
@@ -58,7 +58,7 @@ CodeFlow AI is a responsive AI development assistant landing page built with Rea
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 modern-ui-ux/
@@ -87,14 +87,14 @@ modern-ui-ux/
 
 ---
 
-## Getting Started
+## ⚡ Getting Started
 
-### Prerequisites
+### 📋 Prerequisites
 
 - Node.js 20.19+ or 22.12+
 - npm
 
-### Installation
+### 🔧 Installation
 
 1. **Clone the repository:**
 
@@ -123,7 +123,7 @@ No environment variables are required for the current frontend.
 
 ---
 
-## Scripts
+## 📜 Scripts
 
 | Command | Description |
 | --- | --- |
@@ -134,7 +134,7 @@ No environment variables are required for the current frontend.
 
 ---
 
-## Deployment
+## 🚀 Deployment
 
 - **Build command:** `npm run build`
 - **Output directory:** `dist`
