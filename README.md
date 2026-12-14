@@ -96,26 +96,26 @@ modern-ui-ux/
 
 ### 🔧 Installation
 
-1. **Clone the repository:**
+1. **📥 Clone the repository:**
 
    ```bash
    git clone <repository-url>
    cd MODERN-UI-UX
    ```
 
-2. **Install dependencies:**
+2. **📦 Install dependencies:**
 
    ```bash
    npm install
    ```
 
-3. **Start the development server:**
+3. **▶️ Start the development server:**
 
    ```bash
    npm run dev
    ```
 
-4. **Open the local app:**
+4. **🌐 Open the local app:**
 
    Visit [http://localhost:5173](http://localhost:5173), or the URL printed by Vite.
 
